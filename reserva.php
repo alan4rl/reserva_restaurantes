@@ -24,6 +24,12 @@ $mensaje = $_GET['mensaje'] ?? '';
     <label>Nº Personas:</label>
     <input type="number" name="personas" min="1" max="25" required><br><br>
 
+    <label>Correo electrónico:</label>
+    <input type="email" name="email" required><br><br>
+
+    <label>Nombre de la reserva:</label>
+    <input type="text" name="nombre" required><br><br>
+
     <input type="submit" value="Reservar">
   </form>
 </body>
